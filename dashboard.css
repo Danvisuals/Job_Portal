@@ -1,0 +1,75 @@
+/* Dashboard common styles for admin, applicant, and employer pages */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    display: flex;
+}
+
+/* Sidebar */
+.sidebar {
+    width: 220px;
+    background-color: #0056b3;
+    color: white;
+    height: 100vh;
+    position: relative;
+    transition: width 0.3s ease;
+    padding-top: 60px;
+}
+
+.sidebar.collapsed {
+    width: 60px;
+}
+
+.sidebar.collapsed a {
+    display: none;
+}
+
+.sidebar #toggleBtn {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    padding: 6px 10px;
+    font-size: 18px;
+    background: #003f7f;
+    border: none;
+    border-radius: 5px;
+    color: white;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.sidebar #toggleBtn:hover {
+    background-color: #002e5c;
+}
+
+.sidebar.collapsed #toggleBtn {
+    right: 5px;
+}
+
+.sidebar a {
+    display: block;
+    padding: 15px 20px;
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    transition: background 0.3s;
+}
+
+.sidebar a:hover {
+    background-color: #003d82;
+}
+
+.main {
+    flex-grow: 1;
+    padding: 40px;
+    background-color: #f8f8f8;
+    transition: margin-left 0.3s ease;
+}
+
+.main h1 {
+    margin-top: 0;
+}
+
+/* Small utility: keep toggle script friendly if stacked */
+.sidebar, .main { box-sizing: border-box; }
